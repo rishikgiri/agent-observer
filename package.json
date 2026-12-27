@@ -1,16 +1,25 @@
 {
   "name": "@rkgiri/agent-observer",
-  "version": "0.1.0",
-  "description": "Shows what your AI agent did: tools, steps, errors, time and tokens.",
+  "version": "0.1.1",
+  "description": "See what your AI agent did: tools, steps, errors, time and tokens. Finds loops and can stop them.",
   "keywords": [
     "ai",
+    "ai-agents",
     "agent",
     "observability",
     "tracing",
+    "llm",
     "tools",
-    "llm"
+    "tokens",
+    "loop-detection",
+    "cli"
   ],
   "homepage": "https://rishikeshkumar.com/node-packages/agent-observer/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/agent-observer.git"
+  },
+  "bugs": "https://github.com/rishikgiri/agent-observer/issues",
   "license": "MIT",
   "author": "Rishikesh Giri (https://rishikeshkumar.com)",
   "type": "module",
@@ -36,11 +45,6 @@
   "publishConfig": {
     "access": "public"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/rishikgiri/agent-observer.git"
-  },
-  "bugs": "https://github.com/rishikgiri/agent-observer/issues",
   "scripts": {
     "test": "node --test \"test/*.test.js\""
   }
