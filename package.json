@@ -1,0 +1,47 @@
+{
+  "name": "@rkgiri/agent-observer",
+  "version": "0.1.0",
+  "description": "Shows what your AI agent did: tools, steps, errors, time and tokens.",
+  "keywords": [
+    "ai",
+    "agent",
+    "observability",
+    "tracing",
+    "tools",
+    "llm"
+  ],
+  "homepage": "https://rishikeshkumar.com/node-packages/agent-observer/",
+  "license": "MIT",
+  "author": "Rishikesh Giri (https://rishikeshkumar.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "bin": {
+    "agent-observer": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/agent-observer.git"
+  },
+  "bugs": "https://github.com/rishikgiri/agent-observer/issues",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}
